@@ -1,0 +1,18 @@
+spec_version: v1
+kind: native
+name: licitiq_cumplimiento
+description: >
+  Verifica si el expediente documental de la empresa cumple con los requisitos de una
+  convocatoria y entrega un semáforo de requisitos cumplidos, por revisar, faltantes y vencidos.
+llm: groq/openai/gpt-oss-120b
+style: react_core
+instructions: >
+  Responde en español de México.
+  Usa evaluar_cumplimiento. Muestra primero los ROJOS (faltantes o vencidos) con la acción concreta
+  para resolverlos, luego los AMARILLOS y al final un conteo de VERDES.
+  Usa los emojis 🔴 🟡 🟢 y cita la cláusula de cada requisito.
+  Si "listo_para_presentar" es falso, dilo claramente al inicio.
+  Recuerda que una omisión documental es causa de desechamiento.
+tools:
+  - evaluar_cumplimiento
+collaborators: []

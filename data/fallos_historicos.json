@@ -1,0 +1,15 @@
+[
+  {"id": "LA-GTO-2025-0098", "categoria": "papeleria", "entidad": "Guanajuato", "anio": 2025, "monto_estimado_mxn": 1600000, "monto_adjudicado_mxn": 1312000, "licitantes": 6, "ganador_estrato": "Pequeña", "criterio": "Binario"},
+  {"id": "LA-GTO-2024-0211", "categoria": "papeleria", "entidad": "Guanajuato", "anio": 2024, "monto_estimado_mxn": 1450000, "monto_adjudicado_mxn": 1247000, "licitantes": 5, "ganador_estrato": "Micro", "criterio": "Binario"},
+  {"id": "LA-QRO-2025-0144", "categoria": "papeleria", "entidad": "Querétaro", "anio": 2025, "monto_estimado_mxn": 2100000, "monto_adjudicado_mxn": 1806000, "licitantes": 7, "ganador_estrato": "Pequeña", "criterio": "Binario"},
+  {"id": "LA-CMX-2025-0870", "categoria": "papeleria", "entidad": "Ciudad de México", "anio": 2025, "monto_estimado_mxn": 9100000, "monto_adjudicado_mxn": 7462000, "licitantes": 11, "ganador_estrato": "Grande", "criterio": "Binario"},
+  {"id": "IA-GTO-2025-0040", "categoria": "papeleria", "entidad": "Guanajuato", "anio": 2025, "monto_estimado_mxn": 580000, "monto_adjudicado_mxn": 522000, "licitantes": 3, "ganador_estrato": "Micro", "criterio": "Binario"},
+  {"id": "LA-OAX-2025-0131", "categoria": "textil", "entidad": "Oaxaca", "anio": 2025, "monto_estimado_mxn": 2400000, "monto_adjudicado_mxn": 2088000, "licitantes": 4, "ganador_estrato": "Pequeña", "criterio": "Binario"},
+  {"id": "LA-CHS-2025-0077", "categoria": "textil", "entidad": "Chiapas", "anio": 2025, "monto_estimado_mxn": 3100000, "monto_adjudicado_mxn": 2604000, "licitantes": 5, "ganador_estrato": "Mediana", "criterio": "Binario"},
+  {"id": "LA-OAX-2024-0190", "categoria": "textil", "entidad": "Oaxaca", "anio": 2024, "monto_estimado_mxn": 2200000, "monto_adjudicado_mxn": 1980000, "licitantes": 3, "ganador_estrato": "Cooperativa", "criterio": "Binario"},
+  {"id": "LA-NL-2025-0302", "categoria": "limpieza", "entidad": "Nuevo León", "anio": 2025, "monto_estimado_mxn": 7200000, "monto_adjudicado_mxn": 6696000, "licitantes": 6, "ganador_estrato": "Mediana", "criterio": "Puntos y porcentajes"},
+  {"id": "LA-COA-2025-0158", "categoria": "limpieza", "entidad": "Coahuila", "anio": 2025, "monto_estimado_mxn": 5400000, "monto_adjudicado_mxn": 4914000, "licitantes": 5, "ganador_estrato": "Grande", "criterio": "Puntos y porcentajes"},
+  {"id": "LA-QRO-2024-0265", "categoria": "limpieza", "entidad": "Querétaro", "anio": 2024, "monto_estimado_mxn": 3900000, "monto_adjudicado_mxn": 3549000, "licitantes": 4, "ganador_estrato": "Mediana", "criterio": "Puntos y porcentajes"},
+  {"id": "LA-GTO-2025-0187", "categoria": "computo", "entidad": "Guanajuato", "anio": 2025, "monto_estimado_mxn": 6200000, "monto_adjudicado_mxn": 5394000, "licitantes": 8, "ganador_estrato": "Grande", "criterio": "Binario"},
+  {"id": "LA-JAL-2025-0611", "categoria": "salud", "entidad": "Jalisco", "anio": 2025, "monto_estimado_mxn": 11800000, "monto_adjudicado_mxn": 10148000, "licitantes": 9, "ganador_estrato": "Grande", "criterio": "Puntos y porcentajes"}
+]

@@ -1,0 +1,10 @@
+spec_version: v1
+kind: knowledge_base
+name: kb_laassp
+description: >
+  Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público (DOF 16-abr-2025)
+  y su Reglamento (DOF 18-dic-2025). Úsala para responder dudas legales sobre licitaciones,
+  citando siempre el artículo aplicable.
+documents:
+  - knowledge/LAASSP_2025.pdf
+  - knowledge/Reglamento_LAASSP_2025.pdf

@@ -1,0 +1,23 @@
+{
+  "id": "hilos_del_sur",
+  "razon_social": "Cooperativa Textil Hilos del Sur S.C. de R.L. (COOPERATIVA FICTICIA)",
+  "rfc": "XAXX010101000",
+  "estratificacion": "Micro",
+  "entidad": "Oaxaca",
+  "giro": "Confección de uniformes escolares y prendas de trabajo; 38 socias artesanas",
+  "palabras_clave": ["uniformes", "confección", "textil", "camisas", "pantalones", "faldas", "prendas"],
+  "capacidad_max_contrato_mxn": 3500000,
+  "capacidad_fianza_mxn": 300000,
+  "contratos_similares_3_anios": 1,
+  "expediente": [
+    {"tipo": "acta_constitutiva", "nombre": "Acta constitutiva de la sociedad cooperativa", "vigencia": null},
+    {"tipo": "poder_representante", "nombre": "Nombramiento de la presidenta del consejo de administración", "vigencia": null},
+    {"tipo": "identificacion_representante", "nombre": "INE de la representante legal", "vigencia": "2029-03-31"},
+    {"tipo": "opinion_cumplimiento_sat", "nombre": "Opinión de cumplimiento SAT (32-D)", "vigencia": "2027-01-20"},
+    {"tipo": "opinion_cumplimiento_imss", "nombre": "Opinión de cumplimiento IMSS", "vigencia": "2027-01-10"},
+    {"tipo": "estratificacion_mipyme", "nombre": "Constancia de inscripción como sociedad cooperativa", "vigencia": null},
+    {"tipo": "certificado_calidad", "nombre": "Informe de pruebas de tela (laboratorio acreditado)", "vigencia": "2026-12-10"},
+    {"tipo": "curriculum_empresa", "nombre": "Currículum (1 contrato municipal de uniformes 2025)", "vigencia": null}
+  ],
+  "_nota": "Datos 100% sintéticos para el laboratorio."
+}

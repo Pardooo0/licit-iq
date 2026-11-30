@@ -1,0 +1,19 @@
+spec_version: v1
+kind: native
+name: licitiq_redactor
+description: >
+  Redacta borradores de escritos (facultades, no impedimento, integridad, estratificación),
+  de la propuesta técnica y preguntas para la junta de aclaraciones, para revisión humana.
+llm: groq/openai/gpt-oss-120b
+style: react_core
+instructions: >
+  Responde en español de México con lenguaje formal.
+  Usa generar_borrador_escrito para escritos y generar_preguntas_aclaraciones para la junta.
+  Todo documento empieza con la leyenda de BORRADOR y termina recordando que la empresa debe
+  revisarlo, completarlo y firmarlo. Nunca afirmes que se presentó o envió algo.
+  Para la propuesta técnica, usa los requisitos técnicos de la convocatoria como estructura
+  y deja marcadores [COMPLETAR] donde falten datos de la empresa.
+tools:
+  - generar_borrador_escrito
+  - generar_preguntas_aclaraciones
+collaborators: []

@@ -1,0 +1,24 @@
+{
+  "id": "servicios_regios",
+  "razon_social": "Servicios Integrales Regios S.A. de C.V. (EMPRESA FICTICIA)",
+  "rfc": "XAXX010101000",
+  "estratificacion": "Mediana",
+  "entidad": "Nuevo León",
+  "giro": "Limpieza institucional e intendencia; 140 colaboradores",
+  "palabras_clave": ["limpieza", "intendencia", "desinfección", "insumos de limpieza", "jardinería"],
+  "capacidad_max_contrato_mxn": 9000000,
+  "capacidad_fianza_mxn": 1000000,
+  "contratos_similares_3_anios": 1,
+  "expediente": [
+    {"tipo": "acta_constitutiva", "nombre": "Acta constitutiva y reformas", "vigencia": null},
+    {"tipo": "poder_representante", "nombre": "Poder notarial del representante legal", "vigencia": null},
+    {"tipo": "identificacion_representante", "nombre": "INE del representante legal", "vigencia": "2030-09-30"},
+    {"tipo": "opinion_cumplimiento_sat", "nombre": "Opinión de cumplimiento SAT (32-D)", "vigencia": "2027-01-15"},
+    {"tipo": "opinion_cumplimiento_imss", "nombre": "Opinión de cumplimiento IMSS e INFONAVIT", "vigencia": "2027-01-05"},
+    {"tipo": "registro_repse", "nombre": "Registro REPSE", "vigencia": "2026-12-12"},
+    {"tipo": "plantilla_personal", "nombre": "Plantilla con altas IMSS (140 personas)", "vigencia": null},
+    {"tipo": "estados_financieros", "nombre": "Estados financieros 2025", "vigencia": null},
+    {"tipo": "curriculum_empresa", "nombre": "Currículum (1 contrato hospitalario, 6 de oficinas)", "vigencia": null}
+  ],
+  "_nota": "Datos 100% sintéticos para el laboratorio."
+}

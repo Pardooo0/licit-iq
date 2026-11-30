@@ -1,0 +1,24 @@
+{
+  "id": "papelera_bajio",
+  "razon_social": "Papelera del Bajío S.A. de C.V. (EMPRESA FICTICIA)",
+  "rfc": "XAXX010101000",
+  "estratificacion": "Pequeña",
+  "entidad": "Guanajuato",
+  "giro": "Comercialización de papelería, consumibles de cómputo y artículos de oficina",
+  "palabras_clave": ["papelería", "tóner", "cartuchos", "hojas", "oficina", "consumibles de cómputo", "impresión"],
+  "capacidad_max_contrato_mxn": 3000000,
+  "capacidad_fianza_mxn": 400000,
+  "contratos_similares_3_anios": 3,
+  "expediente": [
+    {"tipo": "acta_constitutiva", "nombre": "Acta constitutiva y reformas", "vigencia": null},
+    {"tipo": "poder_representante", "nombre": "Poder notarial del representante legal", "vigencia": null},
+    {"tipo": "identificacion_representante", "nombre": "INE del representante legal", "vigencia": "2031-06-30"},
+    {"tipo": "constancia_situacion_fiscal", "nombre": "Constancia de situación fiscal", "vigencia": "2027-01-31"},
+    {"tipo": "opinion_cumplimiento_sat", "nombre": "Opinión de cumplimiento SAT (32-D)", "vigencia": "2026-12-07"},
+    {"tipo": "opinion_cumplimiento_imss", "nombre": "Opinión de cumplimiento IMSS", "vigencia": "2026-12-31"},
+    {"tipo": "estratificacion_mipyme", "nombre": "Manifiesto de estratificación MiPyME", "vigencia": null},
+    {"tipo": "estados_financieros", "nombre": "Estados financieros 2025", "vigencia": null},
+    {"tipo": "curriculum_empresa", "nombre": "Currículum empresarial (3 contratos con gobierno estatal)", "vigencia": null}
+  ],
+  "_nota": "Datos 100% sintéticos para el laboratorio. El RFC es el genérico de público en general."
+}
