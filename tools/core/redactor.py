@@ -40,8 +40,10 @@ def tipos_disponibles() -> list[str]:
 
 def borrador_escrito(tipo: str, empresa: dict, convocatoria: dict,
                      representante: str = "[NOMBRE DEL REPRESENTANTE LEGAL]") -> dict:
+    # La validación de `tipo` y `representante` se realiza en servicio.py antes de llegar aquí.
+    # La comprobación interna es un segundo nivel de defensa.
     if tipo not in _PLANTILLAS:
-        return {"error": f"Tipo no soportado. Usa uno de: {', '.join(_PLANTILLAS)}"}
+        return {"error": "Tipo de escrito no soportado"}
     titulo, cuerpo = _PLANTILLAS[tipo]
     texto = cuerpo.format(
         representante=representante,

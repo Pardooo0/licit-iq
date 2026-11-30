@@ -15,6 +15,7 @@ TOOLS, DATA, DIST = RAIZ / "tools", RAIZ / "data", RAIZ / "dist"
 MODULOS = [
     ("core", "core/__init__.py", True),
     ("core.datos", "core/datos.py", False),
+    ("core.validacion", "core/validacion.py", False),
     ("core.vigia", "core/vigia.py", False),
     ("core.analista", "core/analista.py", False),
     ("core.cumplimiento", "core/cumplimiento.py", False),
