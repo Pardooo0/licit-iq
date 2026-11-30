@@ -140,3 +140,113 @@ def test_cargar_empresa_acepta_id_valido():
     # Un ID que pasa la regex no lanza excepción (puede devolver None si el archivo no existe).
     resultado = cargar_empresa("papelera_bajio")
     assert resultado is None or isinstance(resultado, dict)
+
+
+# ── Nueva convocatoria: LA-GTO-2026-0142 (prueba generada por skill nueva-convocatoria) ──
+
+def test_nueva_convocatoria_LA_GTO_2026_0142_clausulas_y_apertura():
+    """Verifica que extraer_requisitos encuentra todas las cláusulas de las
+    secciones 2, 3 y 4 y la fecha de apertura para LA-GTO-2026-0142."""
+    import re
+    import pathlib
+
+    conv_id = "LA-GTO-2026-0142"
+    ficha = servicio.extraer_requisitos(conv_id)
+    assert "error" not in ficha, ficha.get("error")
+
+    # Cláusulas de las secciones 2, 3 y 4
+    encontradas = {r["clausula"] for r in ficha["requisitos"]}
+    texto = pathlib.Path("data/bases/LA-GTO-2026-0142.txt").read_text(encoding="utf-8")
+    esperadas = {m.group(1) for m in re.finditer(r"^([234]\.\d+)\s", texto, re.MULTILINE)}
+    assert esperadas, "No se encontraron cláusulas en secciones 2, 3 o 4 en el archivo de bases"
+    assert esperadas <= encontradas, f"Cláusulas faltantes: {esperadas - encontradas}"
+
+    # Fecha de apertura presente en fechas_clave
+    apertura = ficha.get("apertura_proposiciones", "")
+    assert apertura, "El campo apertura_proposiciones está vacío"
+    fechas_iso = {f["fecha"] for f in ficha.get("fechas_clave", [])}
+    apertura_corta = apertura[:16]
+    assert any(f.startswith(apertura_corta) for f in fechas_iso), (
+        f"La fecha de apertura {apertura_corta} no aparece en fechas_clave: {fechas_iso}"
+    )
+
+
+# ── Nueva convocatoria: IA-GTO-2026-0061 ──────────────────────────────────────
+
+def test_nueva_convocatoria_IA_GTO_2026_0061_clausulas_y_apertura():
+    """Verifica que extraer_requisitos encuentra todas las cláusulas de las
+    secciones 2, 3 y 4 y la fecha de apertura para IA-GTO-2026-0061."""
+    import re
+    import pathlib
+
+    conv_id = "IA-GTO-2026-0061"
+    ficha = servicio.extraer_requisitos(conv_id)
+    assert "error" not in ficha, ficha.get("error")
+
+    # Cláusulas de las secciones 2, 3 y 4
+    encontradas = {r["clausula"] for r in ficha["requisitos"]}
+    texto = pathlib.Path("data/bases/IA-GTO-2026-0061.txt").read_text(encoding="utf-8")
+    esperadas = {m.group(1) for m in re.finditer(r"^([234]\.\d+)\s", texto, re.MULTILINE)}
+    assert esperadas, "No se encontraron cláusulas en secciones 2, 3 o 4 en el archivo de bases"
+    assert esperadas <= encontradas, f"Cláusulas faltantes: {esperadas - encontradas}"
+
+    # Fecha de apertura presente en fechas_clave
+    apertura = ficha.get("apertura_proposiciones", "")
+    assert apertura, "El campo apertura_proposiciones está vacío"
+    fechas_iso = {f["fecha"] for f in ficha.get("fechas_clave", [])}
+    apertura_corta = apertura[:16]
+    assert any(f.startswith(apertura_corta) for f in fechas_iso), (
+        f"La fecha de apertura {apertura_corta} no aparece en fechas_clave: {fechas_iso}"
+    )
+
+
+# ── Nueva convocatoria: LA-GTO-2026-0155 ──────────────────────────────────────
+
+def test_nueva_convocatoria_LA_GTO_2026_0155_clausulas_y_apertura():
+    """Verifica que extraer_requisitos encuentra todas las cláusulas de las
+    secciones 2, 3 y 4 y la fecha de apertura para LA-GTO-2026-0155."""
+    import re
+    import pathlib
+
+    conv_id = "LA-GTO-2026-0155"
+    ficha = servicio.extraer_requisitos(conv_id)
+    assert "error" not in ficha, ficha.get("error")
+
+    # Cláusulas de las secciones 2, 3 y 4
+    encontradas = {r["clausula"] for r in ficha["requisitos"]}
+    texto = pathlib.Path("data/bases/LA-GTO-2026-0155.txt").read_text(encoding="utf-8")
+    esperadas = {m.group(1) for m in re.finditer(r"^([234]\.\d+)\s", texto, re.MULTILINE)}
+    assert esperadas, "No se encontraron cláusulas en secciones 2, 3 o 4 en el archivo de bases"
+    assert esperadas <= encontradas, f"Cláusulas faltantes: {esperadas - encontradas}"
+
+    # Fecha de apertura presente en fechas_clave
+    apertura = ficha.get("apertura_proposiciones", "")
+    assert apertura, "El campo apertura_proposiciones está vacío"
+    fechas_iso = {f["fecha"] for f in ficha.get("fechas_clave", [])}
+    apertura_corta = apertura[:16]
+    assert any(f.startswith(apertura_corta) for f in fechas_iso), (
+        f"La fecha de apertura {apertura_corta} no aparece en fechas_clave: {fechas_iso}"
+    )
+
+
+def test_nueva_convocatoria_LA_GTO_2026_0155_mapeo_documentos():
+    """Verifica el mapeo de documentos clave de la convocatoria LA-GTO-2026-0155."""
+    conv_id = "LA-GTO-2026-0155"
+    ficha = servicio.extraer_requisitos(conv_id)
+    assert "error" not in ficha, ficha.get("error")
+
+    tipos = {r["clausula"]: r["tipo_documento"] for r in ficha["requisitos"]}
+    assert tipos.get("2.4") == "opinion_cumplimiento_sat"
+    assert tipos.get("2.5") == "opinion_cumplimiento_imss"
+    assert tipos.get("3.2") == "carta_fabricante"
+    assert tipos.get("3.3") == "curriculum_empresa"
+    assert tipos.get("4.2") == "estados_financieros"
+
+
+def test_nueva_convocatoria_LA_GTO_2026_0155_criterio_y_garantia():
+    """Verifica criterio de evaluación y garantía para LA-GTO-2026-0155."""
+    ficha = servicio.extraer_requisitos("LA-GTO-2026-0155")
+    assert "error" not in ficha, ficha.get("error")
+    assert ficha["criterio_evaluacion"]["clausula"] == "6.1"
+    assert ficha["garantias"][0]["clausula"] == "5.1"
+    assert len(ficha["causas_desechamiento"]) == 2
